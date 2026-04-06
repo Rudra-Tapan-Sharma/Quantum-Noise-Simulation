@@ -14,11 +14,11 @@ def run():
 
     # QUALITY
     if snr > 2:
-        quality = "📶 Excellent"
+        quality = "🟢 Excellent"
     elif snr > 1:
-        quality = "📶 Good"
+        quality = "🟡 Good"
     else:
-        quality = "📶 Poor"
+        quality = "🔴 Poor"
 
     st.subheader(f"SNR: {snr:.2f}")
     st.subheader(f"Call Quality: {quality}")
@@ -38,3 +38,9 @@ def run():
     st.pyplot(fig)
 
     st.info("📍 Calls drop in elevators due to weak signal + high interference.")
+    st.info("📍 Thick walls and concrete can reduce signal strength by up to 90%.")
+    st.info("📍 Electronic devices like routers and microwaves create interference in wireless signals.")
+    st.info("📍 Thermal noise increases with temperature, affecting signal clarity.")
+    st.info("📍 Moving vehicles experience signal fluctuation due to Doppler shift.")
+    st.info("📍 Higher frequency signals (like 5G mmWave) have shorter range but higher data rates.")
+    

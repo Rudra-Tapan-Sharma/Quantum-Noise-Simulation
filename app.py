@@ -157,7 +157,7 @@ elif menu == "LIGO-Style Measurement Limit":
 
 # REAL LIFE APPLICATIONS
 elif menu == "Mobile Signal Quality":
-    st.markdown("## 📡 Mobile Signal Quality")
+    st.markdown("## 📡 Mobile Network Signal Quality")
     st.markdown("---")
     mobile_signal.run()
 
